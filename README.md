@@ -8,6 +8,17 @@ An unofficial, self-signed, lightweight rebuild of the **OpenCode Android compan
 
 > **Not an official release.** Uninstall any official OpenCode app before installing this build. It is signed with a different key, so Play/GitHub updates will not install over it.
 
+## Official app
+
+If your phone runs **Android 13 or later**, you should try the official version instead of this rebuild:
+
+- **Official Website:** https://opencode.ai/mobile
+- **Google Play Store:** https://play.google.com/store/apps/details?id=ai.opencode.mobilecode
+
+The **official app** is the OpenCode Android companion app (`ai.opencode.mobilecode`), made and maintained by the OpenCode team (Anomaly) — its original creators and owners — **not by me**. It is the original, supported way to connect to your OpenCode server from your phone.
+
+This repository is **only an unofficial rebuild** for **older Android versions (Android 9+)**. It is not affiliated with, endorsed by, or maintained by the official OpenCode team.
+
 ## Who built it
 
 I built this together with the **DeepSeek V4.1 Flash 1214** model — and no one else. I simply told it that the app was not supported on my phone, and it built the entire thing for me.
