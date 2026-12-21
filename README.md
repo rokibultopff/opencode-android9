@@ -10,9 +10,11 @@ An unofficial, self-signed, lightweight rebuild of the **OpenCode Android compan
 
 ## Who built it
 
-I built this together with the **DeepSeek 4.1 Plus 1214** model — and no one else. I simply told it that the app was not supported on my phone, and it built the entire thing for me.
+I built this together with the **DeepSeek V4.1 Flash 1214** model — and no one else. I simply told it that the app was not supported on my phone, and it built the entire thing for me.
 
 — [@rokibultopff](https://github.com/rokibultopff)
+
+> **Note from Rokibul:** I (Rokibul) have never installed or used the official app because it was not supported on my phone, so I don't know what it is like or what features it has. If any feature is missing or important, please let me know and I will try to fix or add it.
 
 ## How it was made
 
