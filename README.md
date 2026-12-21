@@ -100,7 +100,7 @@ Notes from the build verification during development:
 
 - **Self-signed build:** cannot update over Play/GitHub installs; existing official app data is not migrated.
 - **Decorative graphics:** AGSL `RuntimeShader` visuals fall back to simpler static/CPU versions below API 33. Functional UI is intact, and API 33+ uses the original effects.
-- **Per-app language picker:** unavailable below API 33; the app folls the system language.
+- **Per-app language picker:** unavailable below API 33; the app follows the system language.
 - **Dictation:** on API 28–32 uses the installed default `SpeechRecognizer` (no on-device language install).
 - **Voice/calls:** kept in the build with API guards but not runtime-tested on API 28.
 - **Push notifications:** not exercised in testing.
